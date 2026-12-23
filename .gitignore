@@ -1,0 +1,7 @@
+data/*.db
+data/*.db-*
+data/.encryption.key
+uploads/*
+!uploads/.gitkeep
+.env
+node_modules/

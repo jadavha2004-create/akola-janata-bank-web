@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official-style modern portal for The Akola Janata Commercial Co-Operative Bank Ltd., Akola — Multistate Scheduled Bank (IFSC: AKJB0000001). Open an account, explore deposits, loans, digital banking, branches, and secure support.">
+  <meta name="theme-color" content="#0371F0">
+  <title>The Akola Janata Commercial Co-Operative Bank Ltd., Akola</title>
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <link rel="stylesheet" href="/css/styles.css?v=3.0.0">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar" role="region" aria-label="Bank alerts and helpline">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span><strong>RBI Continuous Clearing:</strong> Same-day cheque clearing live w.e.f. 04-Oct-2025</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span class="hide-sm">IFSC: <strong class="tabular">AKJB0000001</strong></span>
+        <span class="utility-sep hide-sm" aria-hidden="true">|</span>
+        <span class="hide-md">DICGC Insured up to ₹5 Lakh</span>
+      </div>
+      <div class="utility-right">
+        <a href="tel:18002333400" class="utility-link" title="Toll-Free Helpline (10 AM - 6 PM)">
+          <span class="ico-inline" data-icon="phone"></span>
+          <span class="tabular">1800-233-3400</span>
+        </a>
+        <a href="#/notices" class="utility-link hide-sm">Notices &amp; Re-KYC</a>
+        <a href="#/branches" class="utility-link hide-sm">37 Branches</a>
+        <a href="#/support" class="utility-link">Report Fraud</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" aria-label="The Akola Janata Commercial Co-Operative Bank Ltd., Akola — Home">
+        <div class="brand-crest" aria-hidden="true">
+          <img src="/assets/logo.png" alt="Akola Janata Bank logo" width="44" height="44" class="brand-logo-img">
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">The Akola Janata Commercial Co-Operative Bank Ltd.</span>
+          <span class="brand-sub">Akola · Multistate Scheduled Bank · Est. 1969</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#/" class="nav-link" data-nav="home">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-drop-btn" aria-expanded="false" data-nav="about">
+            About Us <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="#/about">Our Heritage &amp; Profile</a>
+            <a href="#/financials">Financial Strength (FY 24–25)</a>
+            <a href="#/leadership">Board &amp; Branch Chairmen</a>
+            <a href="#/branches">Branches &amp; Ext. Counters</a>
+            <a href="#/careers">Careers (14 Posts)</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-drop-btn" aria-expanded="false" data-nav="products">
+            Banking <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="#/deposits">Deposits &amp; FD Rates</a>
+            <a href="#/loans">Loans &amp; Advances</a>
+            <a href="#/charges">Service Charges &amp; Lockers</a>
+            <a href="#/calculators">FD &amp; Loan EMI Calculators</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-drop-btn" aria-expanded="false" data-nav="digital">
+            Digital <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="#/digital">Digital Banking Hub</a>
+            <a href="#/digital?tab=payjan">AJCCB PayJan Mobile App</a>
+            <a href="#/digital?tab=payments">NEFT / RTGS / IMPS / UPI</a>
+            <a href="#/digital?tab=positive-pay">Positive Pay System</a>
+            <a href="#/digital?tab=demat">D-MAT &amp; Franking Services</a>
+            <a href="#/digital?tab=pan-aadhaar">PAN–Aadhaar Linking</a>
+          </div>
+        </div>
+        <a href="#/downloads" class="nav-link" data-nav="downloads">Downloads</a>
+        <a href="#/support" class="nav-link" data-nav="support">Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-open-btn" aria-label="Search bank website" title="Search (Ctrl+K)">
+          <span data-icon="search"></span>
+        </button>
+        <a href="https://netbanking.akolajanata.bank.in/retailbanking/lhome.do" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm hide-sm">
+          Net Banking
+        </a>
+        <a href="#/open-account" class="btn btn-gold btn-sm mobile-cta-hide">
+          Open Account
+        </a>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+          <span data-icon="menu"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" hidden>
+    <div class="mobile-drawer-head">
+      <div style="display:flex; align-items:center; gap:9px;">
+        <img src="/assets/logo.png" alt="" width="30" height="30" class="brand-logo-img">
+        <span class="brand-title" style="color:#003B82; font-size:0.86rem;">The Akola Janata Commercial Co-Op Bank Ltd.</span>
+      </div>
+      <button type="button" class="icon-btn" id="mobile-close-btn" aria-label="Close menu">✕</button>
+    </div>
+    <div class="mobile-drawer-body">
+      <a href="#/open-account" class="btn btn-gold btn-block mb-3">Open New Account</a>
+      <a href="https://netbanking.akolajanata.bank.in/retailbanking/lhome.do" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block mb-4">Net Banking Login ↗</a>
+      <div class="mobile-group">
+        <div class="mobile-group-title">Core Banking</div>
+        <a href="#/">Home</a>
+        <a href="#/deposits">Deposits &amp; FD Rates</a>
+        <a href="#/loans">Loans &amp; Advances</a>
+        <a href="#/charges">Service Charges &amp; Lockers</a>
+        <a href="#/calculators">EMI &amp; FD Calculators</a>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title">Digital &amp; Services</div>
+        <a href="#/digital">Digital Banking Hub</a>
+        <a href="#/digital?tab=payments">NEFT / RTGS / IMPS / UPI</a>
+        <a href="#/digital?tab=positive-pay">Positive Pay System</a>
+        <a href="#/digital?tab=demat">D-MAT &amp; Franking</a>
+        <a href="#/digital?tab=pan-aadhaar">PAN–Aadhaar Linking</a>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title">About &amp; Disclosures</div>
+        <a href="#/about">About Us &amp; Heritage</a>
+        <a href="#/financials">Financial Strength</a>
+        <a href="#/leadership">Board &amp; Chairmen</a>
+        <a href="#/branches">37 Branches &amp; Directory</a>
+        <a href="#/notices">Notices, Tenders &amp; Unclaimed</a>
+        <a href="#/careers">Careers (14 Posts)</a>
+        <a href="#/downloads">Downloads &amp; Annual Reports</a>
+        <a href="#/support">Support, Complaints &amp; Security</a>
+        <a href="#/privacy">Privacy Policy</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content" tabindex="-1">
+    <div class="loading-shell container">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading Akola Janata Bank portal…</p>
+    </div>
+  </main>
+
+  <!-- Cyber Safety Strip -->
+  <section class="safety-strip" aria-label="Safe banking reminder">
+    <div class="container safety-strip-inner">
+      <div class="safety-strip-text">
+        <span class="safety-badge">SAFE BANKING</span>
+        <span>Never share your OTP, PIN, password, or CVV. Akola Janata Bank will never ask for credentials over call, SMS, or WhatsApp.</span>
+      </div>
+      <a href="#/support?tab=cyber-safety" class="btn btn-sm btn-ghost-light">Read 10 Safety Rules →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-about">
+        <div class="brand footer-brand">
+          <div class="brand-crest" aria-hidden="true">
+            <img src="/assets/logo.png" alt="The Akola Janata Commercial Co-Operative Bank Ltd. logo" width="44" height="44" class="brand-logo-img">
+          </div>
+          <div>
+            <div class="footer-title">The Akola Janata Commercial Co-Operative Bank Ltd., Akola</div>
+            <div class="footer-sub">“Janata Bank, Every One's Bank” · Since 1969</div>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Multistate Scheduled Co-operative Bank registered under MSCS Act (R.No. MSCS/CR/83/99 dt. 23-02-1999) and included in the Second Schedule of the RBI Act (w.e.f. 22.05.1999).
+        </p>
+        <div class="footer-trust-pills">
+          <span class="trust-pill">DICGC Insured</span>
+          <span class="trust-pill">CDSL DP-23100</span>
+          <span class="trust-pill">IFSC: AKJB0000001</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Banking &amp; Accounts</h3>
+        <ul class="footer-links">
+          <li><a href="#/open-account">Open New Account</a></li>
+          <li><a href="#/open-account?tab=track">Track Application</a></li>
+          <li><a href="#/deposits">Deposits &amp; Interest Rates</a></li>
+          <li><a href="#/loans">Loans &amp; Advances</a></li>
+          <li><a href="#/charges">Service Charges &amp; Lockers</a></li>
+          <li><a href="#/calculators">EMI &amp; FD Calculators</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Digital &amp; Investors</h3>
+        <ul class="footer-links">
+          <li><a href="#/digital?tab=payjan">AJCCB PayJan App</a></li>
+          <li><a href="#/digital?tab=payments">NEFT / RTGS / IMPS / UPI</a></li>
+          <li><a href="#/digital?tab=positive-pay">Positive Pay System</a></li>
+          <li><a href="#/digital?tab=demat">D-MAT &amp; Franking</a></li>
+          <li><a href="https://scores.sebi.gov.in" target="_blank" rel="noopener noreferrer">SEBI SCORES ↗</a></li>
+          <li><a href="https://www.dicgc.org.in" target="_blank" rel="noopener noreferrer">DICGC Portal ↗</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Bank &amp; Governance</h3>
+        <ul class="footer-links">
+          <li><a href="#/about">About Us &amp; Heritage</a></li>
+          <li><a href="#/financials">Financial Strength</a></li>
+          <li><a href="#/leadership">Board &amp; Branch Chairmen</a></li>
+          <li><a href="#/branches">37 Branches &amp; Directory</a></li>
+          <li><a href="#/notices">Notices, Tenders &amp; DEAF</a></li>
+          <li><a href="#/careers">Careers (14 Posts)</a></li>
+          <li><a href="#/downloads">Downloads &amp; Annual Reports</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Head Office &amp; Support</h3>
+        <address class="footer-address">
+          <strong>“JANVAIBHAV”</strong><br>
+          Old Cotton Market, P.B. No. 90<br>
+          Akola – 444001, Maharashtra<br>
+          <span class="tabular">STD 0724: 2430012 / 2430241</span><br>
+          Toll-Free: <a href="tel:18002333400" class="tabular"><strong>1800-233-3400</strong></a><br>
+          <span class="muted-light">10:00 AM – 6:00 PM</span>
+        </address>
+        <div class="footer-mini-links">
+          <a href="#/support">Customer Protect</a> ·
+          <a href="#/support?tab=feedback">Feedback</a> ·
+          <a href="#/privacy">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="footer-year">2026</span> The Akola Janata Commercial Co-Operative Bank Ltd., Akola. All rights reserved.</span>
+        <span>Built as a modern, secure reference portal · Official domain: <a href="https://akolajanata.bank.in" target="_blank" rel="noopener noreferrer">akolajanata.bank.in</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="search-modal" hidden role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-panel search-panel">
+      <div class="search-head">
+        <label for="global-search-input" id="search-modal-title" class="sr-only">Search rates, branches, loans, forms and help</label>
+        <span data-icon="search"></span>
+        <input type="search" id="global-search-input" placeholder="Search branches, loan rates, FD, D-MAT, charges, forms, officers…" autocomplete="off">
+        <button type="button" class="icon-btn" id="search-close-btn" aria-label="Close search">ESC</button>
+      </div>
+      <div class="search-results" id="global-search-results">
+        <p class="search-hint">Try searching: <em>Housing Loan, Senior Citizen, Nagpur, Locker, PayJan, Positive Pay, Grievance, Careers…</em></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/js/app.js?v=3.0.0"></script>
+</body>
+</html>
